@@ -1,0 +1,21 @@
+import 'package:flutter/material.dart';
+
+/// Border radius scale matching the rounded-card visual language
+/// seen throughout the design (cards, inputs, buttons, chips).
+abstract class AppRadius {
+  AppRadius._();
+
+  static const double sm = 8;
+  static const double md = 12;
+  static const double lg = 16;
+  static const double xl = 20;
+  static const double xxl = 24;
+  static const double pill = 999;
+
+  static BorderRadius get smRadius => BorderRadius.circular(sm);
+  static BorderRadius get mdRadius => BorderRadius.circular(md);
+  static BorderRadius get lgRadius => BorderRadius.circular(lg);
+  static BorderRadius get xlRadius => BorderRadius.circular(xl);
+  static BorderRadius get xxlRadius => BorderRadius.circular(xxl);
+  static BorderRadius get pillRadius => BorderRadius.circular(pill);
+}
